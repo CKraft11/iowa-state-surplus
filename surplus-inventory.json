@@ -1,5 +1,5 @@
 {
-    "latestUpdate": "12/03/2026",
+    "latestUpdate": "12/08/2026",
     "items": [
         {
             "itemName": "2 Dr File Cabinet&nbsp;",
@@ -23,7 +23,7 @@
         },
         {
             "itemName": "2 Dr Lateral File Cabinet&nbsp;",
-            "quantity": 1,
+            "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "11/03/2026",
             "tags": [
@@ -33,7 +33,7 @@
         },
         {
             "itemName": "3 Dr File Cabinet&nbsp;",
-            "quantity": 1,
+            "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "12/01/2026",
             "tags": [
@@ -48,6 +48,24 @@
             "dateAdded": "12/03/2026",
             "tags": [
                 "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "3 Hole Punch&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "3M Transparency Film&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
             ]
         },
         {
@@ -70,8 +88,18 @@
             ]
         },
         {
-            "itemName": "5 Dr Lateral File Cabinet&nbsp;",
+            "itemName": "5 Dr File Cabinet&nbsp;",
             "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "5 Dr Lateral File Cabinet&nbsp;",
+            "quantity": 3,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -86,6 +114,15 @@
             "dateAdded": "11/10/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "Acco 2 Hole Punch&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
             ]
         },
         {
@@ -143,6 +180,15 @@
             ]
         },
         {
+            "itemName": "AdTech Hot Glue Gun&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Altec Lansing BXR1221 Subwoofer&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -170,6 +216,15 @@
             ]
         },
         {
+            "itemName": "Anchor Hocking Glass Mixing Bowls 3 Pack&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Apple iMac 10,1 For Parts&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
@@ -191,7 +246,7 @@
         },
         {
             "itemName": "Apple iMac 18,3&nbsp;",
-            "quantity": 2,
+            "quantity": 3,
             "originalQuantity": 3,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -230,6 +285,35 @@
             ]
         },
         {
+            "itemName": "Apple iPad 2 16 GB w/Charger&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple iPad 6 32 GB with Keyboard Case&nbsp;",
+            "quantity": 4,
+            "originalQuantity": 4,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple iPhone 11 64 GB w/Charger&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
+                "Apple"
+            ]
+        },
+        {
             "itemName": "Apple iPhone 11 64GB w/Charger&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -250,10 +334,90 @@
             ]
         },
         {
+            "itemName": "Apple iPhone 8 64 GB w/Charger&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple iPhone XR 64 GB w/Charger&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
+                "Apple"
+            ]
+        },
+        {
             "itemName": "Apple MacBook Air 10,1 For Parts&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Air 6,1 No OS&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Air 6,2 No OS&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Air 7,1 No OS&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Air 7,2 No OS&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Air 8,1 No Charger&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Air 9,1 No Charger&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer",
                 "Apple"
@@ -270,10 +434,40 @@
             ]
         },
         {
+            "itemName": "Apple MacBook Pro 15,1 No Charger&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
             "itemName": "Apple MacBook Pro 16,1 No Charger&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Pro 16,2 No Charger&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Apple"
+            ]
+        },
+        {
+            "itemName": "Apple MacBook Pro 18,1 No Charger&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer",
                 "Apple"
@@ -354,11 +548,79 @@
             ]
         },
         {
+            "itemName": "Audio-Technica Microphone Clip&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Auxiliary Audio Cables&nbsp;",
             "quantity": 8,
             "originalQuantity": 29,
             "dateAdded": "10/27/2026",
             "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Avery 5366 Filing Labels&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Avery 5766 File Folder Labels&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Avery 5966 Filing Labels&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Avery 8371 Business Cards&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Avery 8660 Mailing Labels&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Axis M1025 Network Camera&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
                 "Computer"
             ]
         },
@@ -410,15 +672,6 @@
             ]
         },
         {
-            "itemName": "Bio-Rad Cooling Module Non-CFC&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Biospec 3110 Mini-Beadbeater&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -437,12 +690,12 @@
             ]
         },
         {
-            "itemName": "Black &amp; Decker Vacuum Seal Rolls 2 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
+            "itemName": "BK Precision 1686 Power Supply&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
             "tags": [
-                "Furniture/Appliances"
+                "Computer"
             ]
         },
         {
@@ -473,6 +726,15 @@
             ]
         },
         {
+            "itemName": "Bodine Electric 24A4BEPM-D3 Gearmotor&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Bookshelf Metal 5 Shelves&nbsp;",
             "quantity": 1,
             "originalQuantity": 2,
@@ -500,12 +762,40 @@
             ]
         },
         {
+            "itemName": "Boxlight XP-55m Projector&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Projector"
+            ]
+        },
+        {
+            "itemName": "Brady BMP 51 Label Maker w/ Case&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Brinkmann Buchi Rotavapor-R w/ Stand&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "Brinkmann Heidolph Laborota 4000 Rotary Evaporator&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
             ]
         },
         {
@@ -527,6 +817,15 @@
             ]
         },
         {
+            "itemName": "Buchi B-490 Heating Bath&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Bucket&nbsp;",
             "quantity": 4,
             "originalQuantity": 3,
@@ -545,12 +844,41 @@
             ]
         },
         {
+            "itemName": "Buffalo Nfiniti WHR-HP-G300N Router&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Networking"
+            ]
+        },
+        {
             "itemName": "Bulletin Board&nbsp;",
             "quantity": 5,
             "originalQuantity": 2,
             "dateAdded": "8/06/2026",
             "tags": [
                 "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Bunk Ladder Wood&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Business Source 21050 Laser Labels&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
             ]
         },
         {
@@ -580,6 +908,16 @@
             "dateAdded": "11/17/2026",
             "tags": [
                 "Scientific",
+                "AV"
+            ]
+        },
+        {
+            "itemName": "Canon CanoScan 5600F Scanner&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
                 "AV"
             ]
         },
@@ -640,7 +978,7 @@
         },
         {
             "itemName": "Chair Blue&nbsp;",
-            "quantity": 2,
+            "quantity": 3,
             "originalQuantity": 1,
             "dateAdded": "10/13/2026",
             "tags": [
@@ -702,6 +1040,15 @@
             ]
         },
         {
+            "itemName": "Chair Metal Green&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
             "itemName": "Chair Metal, Blue&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -730,7 +1077,7 @@
         },
         {
             "itemName": "Chair Red&nbsp;",
-            "quantity": 4,
+            "quantity": 7,
             "originalQuantity": 1,
             "dateAdded": "10/27/2026",
             "tags": [
@@ -810,6 +1157,15 @@
             ]
         },
         {
+            "itemName": "Chauvet DJ Foot Controller&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Chefmate HM-3000 Hand Mixer&nbsp;",
             "quantity": 1,
             "originalQuantity": 2,
@@ -868,6 +1224,15 @@
             "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "12/03/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Colander Plastic&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -991,6 +1356,26 @@
             ]
         },
         {
+            "itemName": "D-Link DGS-1005D Switch&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Networking"
+            ]
+        },
+        {
+            "itemName": "D-Link DSS-8+ Switch&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Networking"
+            ]
+        },
+        {
             "itemName": "DBX PB-48 Patchbay&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1011,7 +1396,7 @@
         },
         {
             "itemName": "Dell 24\" Monitor&nbsp;",
-            "quantity": 1,
+            "quantity": 5,
             "originalQuantity": 1,
             "dateAdded": "12/03/2026",
             "tags": [
@@ -1038,6 +1423,15 @@
                 "Furniture/Appliances",
                 "Computer",
                 "Projector"
+            ]
+        },
+        {
+            "itemName": "Dell D6000 Dock&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
             ]
         },
         {
@@ -1079,6 +1473,33 @@
             ]
         },
         {
+            "itemName": "Dell Inspiron 3537 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Inspiron 7720 No Drive&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell K16A Dock&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Dell K17A Dock&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1088,10 +1509,28 @@
             ]
         },
         {
+            "itemName": "Dell K20A Dock&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Dell Latitude 3310 2-in-1 No Charger&nbsp;",
             "quantity": 2,
             "originalQuantity": 1,
             "dateAdded": "10/13/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 3460 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer"
             ]
@@ -1134,9 +1573,18 @@
         },
         {
             "itemName": "Dell Latitude 5420 No Charger&nbsp;",
-            "quantity": 1,
+            "quantity": 2,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 5480 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer"
             ]
@@ -1160,8 +1608,62 @@
             ]
         },
         {
-            "itemName": "Dell Latitude 7490 w/Charger&nbsp;",
+            "itemName": "Dell Latitude 7410 No Charger&nbsp;",
             "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 7420 w/Charger&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 7430 No Charger&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 7430 w/Charger&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 7480 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 7480 w/Charger&nbsp;",
+            "quantity": 4,
+            "originalQuantity": 4,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude 7490 w/Charger&nbsp;",
+            "quantity": 3,
             "originalQuantity": 3,
             "dateAdded": "10/06/2026",
             "tags": [
@@ -1196,10 +1698,109 @@
             ]
         },
         {
+            "itemName": "Dell Latitude E5450 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E5450 w/Charger&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E6400 For Parts&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Dell Latitude E6400 No Drive&nbsp;",
             "quantity": 1,
             "originalQuantity": 3,
             "dateAdded": "9/15/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E6410 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E6430 For Parts&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E6520 No Drive&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E6530 No Drive&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E6540 No Drive&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E7440 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E7450 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E7450 w/Charger&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer"
             ]
@@ -1214,8 +1815,17 @@
             ]
         },
         {
-            "itemName": "Dell Latitude E7470 w/Charger&nbsp;",
+            "itemName": "Dell Latitude E7470 For Parts&nbsp;",
             "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Latitude E7470 w/Charger&nbsp;",
+            "quantity": 10,
             "originalQuantity": 5,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -1244,7 +1854,7 @@
         },
         {
             "itemName": "Dell Monitor 24\"&nbsp;",
-            "quantity": 6,
+            "quantity": 7,
             "originalQuantity": 4,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -1253,8 +1863,28 @@
             ]
         },
         {
+            "itemName": "Dell Monitor 24”&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Monitor/TV",
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Monitor 27\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Monitor/TV",
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Dell Optiplex 5040&nbsp;",
-            "quantity": 3,
+            "quantity": 4,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -1263,8 +1893,17 @@
         },
         {
             "itemName": "Dell Optiplex 7050&nbsp;",
-            "quantity": 2,
+            "quantity": 5,
             "originalQuantity": 6,
+            "dateAdded": "11/17/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Optiplex 7060&nbsp;",
+            "quantity": 16,
+            "originalQuantity": 13,
             "dateAdded": "11/17/2026",
             "tags": [
                 "Computer"
@@ -1280,10 +1919,19 @@
             ]
         },
         {
-            "itemName": "Dell Optiplex 7060&nbsp;",
-            "quantity": 10,
-            "originalQuantity": 13,
-            "dateAdded": "11/17/2026",
+            "itemName": "Dell Optiplex 7060 For Parts&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Dell Optiplex 7070&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer"
             ]
@@ -1362,7 +2010,7 @@
         },
         {
             "itemName": "Dell Precision Tower 3420&nbsp;",
-            "quantity": 1,
+            "quantity": 5,
             "originalQuantity": 2,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -1379,6 +2027,15 @@
             ]
         },
         {
+            "itemName": "Dell Precision Tower 3620&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Delta NovoConnect B360 Wireless Presentation System&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1388,12 +2045,30 @@
             ]
         },
         {
+            "itemName": "Denon DN-500BD MKII Blu-Ray Player (Parts Only)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Denville Scientific 260D MicroCentrifuge [For Parts]&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/20/2026",
             "tags": [
                 "Scientific"
+            ]
+        },
+        {
+            "itemName": "Desk Lamp&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
             ]
         },
         {
@@ -1412,6 +2087,33 @@
             "dateAdded": "10/27/2026",
             "tags": [
                 "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Desk Metal/Composite Top 72\" x 30\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Desk Wood 43\" x 29\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Dewalt Tool Box&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Tools"
             ]
         },
         {
@@ -1505,6 +2207,15 @@
             ]
         },
         {
+            "itemName": "Dudley GWSP-47 Softball&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Duffel Bag&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1523,12 +2234,39 @@
             ]
         },
         {
+            "itemName": "Duratrax Pit Mat&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Easel&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/19/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "Eaton Cutler-Hammer AE16KN0 Starter Assembly&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Tools"
+            ]
+        },
+        {
+            "itemName": "Ekho Three Pedometer&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
             ]
         },
         {
@@ -1578,6 +2316,24 @@
             ]
         },
         {
+            "itemName": "Eppendorf 5417C Centrifuge&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Eppendorf 5430 Centrifuge (Parts Only)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Epson GT-2500&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1587,19 +2343,20 @@
             ]
         },
         {
+            "itemName": "Epson Perfection V700 Scanner&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Projector"
+            ]
+        },
+        {
             "itemName": "Ergotron Sit Stand Desk Converter&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/27/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Ergotron Sit/Stand Desk Topper&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/03/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -1634,6 +2391,54 @@
             ]
         },
         {
+            "itemName": "Extension Cord ~50’&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Extron DTP Crosspoint 4K Series Digital Presentation Matrix&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
+            "itemName": "Extron HDMI DA2&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Extron IN1606 Scaling Presentation Switcher&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
+                "Computer",
+                "Networking"
+            ]
+        },
+        {
+            "itemName": "Extron SMP 300 Series Streaming Media Processor&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Extron XPA 2001&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1656,6 +2461,15 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/03/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Fellowes Footrest&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -1761,7 +2575,7 @@
         },
         {
             "itemName": "Freezer Racks&nbsp;",
-            "quantity": 34,
+            "quantity": 35,
             "originalQuantity": 34,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -1787,10 +2601,19 @@
             ]
         },
         {
-            "itemName": "Misc. GE Lumination Recessed LED Downlights&nbsp;",
+            "itemName": "GBC CombBind C210E Binding Machine&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "GE Lumination Recessed LED Downlights&nbsp;",
+            "quantity": 27,
+            "originalQuantity": 27,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -1853,6 +2676,33 @@
             ]
         },
         {
+            "itemName": "Glass Baking Dish 8” x 8”&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Glass Baking Dish 9” x 13”&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Glass Baking Dish w/ Lid&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Glass Gift Box w/ Lights&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
@@ -1884,6 +2734,33 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/27/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Google ChromeCast Gen2&nbsp;",
+            "quantity": 7,
+            "originalQuantity": 7,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Gooseneck Arm&nbsp;",
+            "quantity": 6,
+            "originalQuantity": 6,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Gopher PaddlePro Plus Pickleball Paddles&nbsp;",
+            "quantity": 20,
+            "originalQuantity": 20,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -1926,8 +2803,17 @@
             ]
         },
         {
+            "itemName": "Handheld Whiteboards&nbsp;",
+            "quantity": 18,
+            "originalQuantity": 18,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
             "itemName": "Hanging File Folders (Box)&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "9/03/2026",
             "tags": [
@@ -1980,6 +2866,24 @@
             ]
         },
         {
+            "itemName": "Holiday Paper Punches 3 Pack&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "Holiday Paper Punches 4 Pack&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
             "itemName": "Holiday Wreath Pre-Lit&nbsp;",
             "quantity": 1,
             "originalQuantity": 3,
@@ -1995,6 +2899,96 @@
             "dateAdded": "11/10/2026",
             "tags": [
                 "Scientific"
+            ]
+        },
+        {
+            "itemName": "HP 1050 Series 79852A Pump System&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "HP 1050 Series 79854A Multiple Wavelength Detector&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "HP 1050 Series 79856A Solvent Conditioning Module&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "HP 201A Toner (Black)&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "HP 201A Toner (Cyan)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "HP 201A Toner (Magenta)&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "HP 201A Toner (Yellow)&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "HP 201X Toner (Cyan)&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "HP 201X Toner (Magenta)&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
+            "itemName": "HP 201X Toner (Yellow)&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
             ]
         },
         {
@@ -2126,6 +3120,15 @@
             ]
         },
         {
+            "itemName": "HP ScanJet 4C&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
             "itemName": "HumanScale M/Connect MCM8S&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -2171,6 +3174,15 @@
             ]
         },
         {
+            "itemName": "Inner Tell E.M.G. Meter&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Insignia NS-BT400 Bluetooth Speaker&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -2187,6 +3199,15 @@
             "tags": [
                 "Computer",
                 "Networking"
+            ]
+        },
+        {
+            "itemName": "IOGear GWHDKIT11 Wireless TV Connection Kit&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Monitor/TV"
             ]
         },
         {
@@ -2244,12 +3265,80 @@
             ]
         },
         {
+            "itemName": "Juki DDL-5600-6 Industrial Sewing Machine w/ Servo Motor &amp; Table (Parts Only)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Juki MF-860 Industrial Sewing Machine w/ Servo Motor &amp; Table&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Juki MO-2504 Industrial Sewing Machine w/ Servo Motor &amp; Table&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Juki MO-3904 Industrial Sewing Machine w/ Servo Motor &amp; Table&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Juki Union Special FS332H01-3B64 Industrial Sewing Machine w/ Servo Motor &amp; Table&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Kenmore Microwave&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
             "itemName": "Keurig 2.0 Coffee Maker&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/13/2026",
             "tags": [
                 "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Keyboard Case&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
             ]
         },
         {
@@ -2400,10 +3489,28 @@
             ]
         },
         {
+            "itemName": "LG LSM-100 Mouse Scanner&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
             "itemName": "Li-Cor Line Quantum Sensor&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "9/29/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Living Accents Shower Curtain Rings 12 Pack&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -2418,12 +3525,39 @@
             ]
         },
         {
+            "itemName": "Logitech G432 Gaming Headset&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
+            "itemName": "Logitech H390 Headset&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Logitech Z323 Subwoofer&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
             "tags": [
                 "Computer"
+            ]
+        },
+        {
+            "itemName": "Ludlum 177-45 Ratemeter&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
             ]
         },
         {
@@ -2460,6 +3594,15 @@
             "dateAdded": "12/01/2026",
             "tags": [
                 "AV"
+            ]
+        },
+        {
+            "itemName": "Matthews Studio Equipment Rolling Case&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
             ]
         },
         {
@@ -2589,6 +3732,15 @@
             ]
         },
         {
+            "itemName": "Microphone Extension Rod&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Microsoft Hololens 1&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -2663,22 +3815,12 @@
             ]
         },
         {
-            "itemName": "Misc. DVD's&nbsp;",
-            "quantity": 28,
-            "originalQuantity": 28,
-            "dateAdded": "12/03/2026",
+            "itemName": "Misc. CPVC Fittings&nbsp;",
+            "quantity": 11,
+            "originalQuantity": 11,
+            "dateAdded": "12/08/2026",
             "tags": [
-                "AV",
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Misc. Hand Tools&nbsp;",
-            "quantity": 5,
-            "originalQuantity": 5,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Tools"
+                "Other"
             ]
         },
         {
@@ -2691,17 +3833,8 @@
             ]
         },
         {
-            "itemName": "Misc. Ornaments&nbsp;",
-            "quantity": 15,
-            "originalQuantity": 50,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Misc. Pots &amp; Pans&nbsp;",
-            "quantity": 16,
+            "quantity": 20,
             "originalQuantity": 21,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -2727,6 +3860,34 @@
             ]
         },
         {
+            "itemName": "Mr.Coffee Coffee Maker&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Multi-Card Reader CR-U6370IB&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "MXL AC-404 USB Microphone&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV",
+                "Computer"
+            ]
+        },
+        {
             "itemName": "National Appliance 3634-2 Controller&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -2742,6 +3903,15 @@
             "dateAdded": "11/19/2026",
             "tags": [
                 "Monitor/TV"
+            ]
+        },
+        {
+            "itemName": "NicPro Easel w/ Bag&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
             ]
         },
         {
@@ -2781,8 +3951,44 @@
             ]
         },
         {
+            "itemName": "Office Depot Sheet Protectors 100 Pack&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Ohaus Adventurer Pro AV114C Balance&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Orbit 27729 Hose Faucet Timer&nbsp;",
+            "quantity": 7,
+            "originalQuantity": 7,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Orbit 27770 Rotating Spike Sprinklers&nbsp;",
+            "quantity": 18,
+            "originalQuantity": 18,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Overhead Bin Metal&nbsp;",
-            "quantity": 2,
+            "quantity": 4,
             "originalQuantity": 5,
             "dateAdded": "6/02/2026",
             "tags": [
@@ -2812,6 +4018,33 @@
             "quantity": 1,
             "originalQuantity": 6,
             "dateAdded": "10/06/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Peavey RX-14 Compression Driver&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Perkin Elmer Lambda 18 UV/VIS Spectrometer&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Perma Power SR10 Surge Suppressor&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -2854,10 +4087,37 @@
             ]
         },
         {
-            "itemName": "Plastic Measuring Cup&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/03/2026",
+            "itemName": "Port Rolling Laptop Bag&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Power Cord 5-20&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Power Cord Adapter 5-20R&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Proctor Silex 3 Hand Mixer&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -2876,6 +4136,15 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Prosilica FA1394B Adapter&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -2912,6 +4181,34 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/30/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "RadioShack 63-1032 Thermometer Hygrometer&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific",
+                "AV"
+            ]
+        },
+        {
+            "itemName": "RadioShack Cassette Storage Case&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
+            "itemName": "Range Plus Golf Balls 12 Pack&nbsp;",
+            "quantity": 10,
+            "originalQuantity": 10,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -2962,6 +4259,15 @@
             ]
         },
         {
+            "itemName": "Robertshaw SP735L Ignition Control Module&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Rocstor USB Console Cable&nbsp;",
             "quantity": 9,
             "originalQuantity": 22,
@@ -2972,7 +4278,7 @@
         },
         {
             "itemName": "Rolling Chair Black&nbsp;",
-            "quantity": 2,
+            "quantity": 3,
             "originalQuantity": 1,
             "dateAdded": "8/27/2026",
             "tags": [
@@ -3017,7 +4323,7 @@
         },
         {
             "itemName": "Rolling Chair Grey&nbsp;",
-            "quantity": 4,
+            "quantity": 5,
             "originalQuantity": 1,
             "dateAdded": "11/03/2026",
             "tags": [
@@ -3180,6 +4486,15 @@
             ]
         },
         {
+            "itemName": "Scienceware Flask Stabilizer Ring&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Sears Craftsman 32-29936 Tiller (Parts Only)&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3252,6 +4567,24 @@
             ]
         },
         {
+            "itemName": "Sheet Protectors (Box)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Shelf Board Wood&nbsp;",
+            "quantity": 9,
+            "originalQuantity": 9,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
             "itemName": "Shelf Metal&nbsp;",
             "quantity": 6,
             "originalQuantity": 2,
@@ -3288,10 +4621,28 @@
             ]
         },
         {
+            "itemName": "Shelving Metal 3 Tire&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
             "itemName": "Shelving Metal 4 Tier w/ Glass Doors&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Shelving Metal 4 Tire&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -3351,6 +4702,34 @@
             ]
         },
         {
+            "itemName": "SII 100 Smart Label Printer&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Singer 4411 Sewing Machine w/ Foot Pedal&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Singer 4423 Sewing Machine w/ Foot Pedal&nbsp;",
+            "quantity": 4,
+            "originalQuantity": 4,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Skyline Mirage Marquee Lite Beam For Display&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3366,6 +4745,15 @@
             "dateAdded": "11/03/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "Smead Expanding File Pockets&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
             ]
         },
         {
@@ -3396,6 +4784,15 @@
             ]
         },
         {
+            "itemName": "Sony TCM-S63 Cassette Recorder&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Sony VGN-S380P For Parts&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3405,10 +4802,28 @@
             ]
         },
         {
+            "itemName": "Sparco Expanding File Pockets 25 Pack&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
             "itemName": "Spectrum WatchDog 2000 Series Weather Station&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Square D KAB36200 Thermal-Magnetic Circuit Breaker&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Scientific"
             ]
@@ -3486,30 +4901,22 @@
             ]
         },
         {
-            "itemName": "Sunglasses&nbsp;",
-            "quantity": 4,
-            "originalQuantity": 4,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Supermicro 847E16-RJBOD1-4U-SAS&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 3,
-            "dateAdded": "8/25/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Swedish 1953 Bronze Medal, Iwar Sjogren&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "Swingline Electric Stapler&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Office",
+                "Scientific"
             ]
         },
         {
@@ -3544,6 +4951,24 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/06/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Table Metal/Composite Top w/ Wheels 30\" x 24\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Table Metal/Composite Top w/ Wheels 36\" x 36\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -3640,10 +5065,38 @@
             ]
         },
         {
+            "itemName": "TOA 900 Series II Amplifier A-906MK2&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Torbal Double Beam Balance&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/27/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "TP-Link TL-WDR3600 Router&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Computer",
+                "Networking"
+            ]
+        },
+        {
+            "itemName": "Transcend Multi-Card Reader&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -3695,6 +5148,15 @@
             ]
         },
         {
+            "itemName": "Tripp-Lite Diagnostic Surge Suppressor&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Trutech CR19 Clock Radio&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3742,21 +5204,11 @@
         },
         {
             "itemName": "Utensil Holder&nbsp;",
-            "quantity": 2,
+            "quantity": 3,
             "originalQuantity": 3,
             "dateAdded": "11/03/2026",
             "tags": [
                 "Other"
-            ]
-        },
-        {
-            "itemName": "UVP CC-60 Chromato-Vue Cabinet&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Furniture/Appliances",
-                "Scientific"
             ]
         },
         {
@@ -3778,10 +5230,10 @@
             ]
         },
         {
-            "itemName": "Vernier Motion Detective&nbsp;",
+            "itemName": "Vernier Motion Detector&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Scientific"
             ]
@@ -3800,6 +5252,15 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Victoreen CDV-715 1A Survey Meter&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
             "tags": [
                 "Scientific"
             ]
@@ -3850,6 +5311,15 @@
             ]
         },
         {
+            "itemName": "VSC Soundpacer C-5 Recorder/Player&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "AV"
+            ]
+        },
+        {
             "itemName": "Wall Mirror&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
@@ -3883,6 +5353,15 @@
             "dateAdded": "11/10/2026",
             "tags": [
                 "Scientific"
+            ]
+        },
+        {
+            "itemName": "Welch Belt Guard and Base Kit&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
             ]
         },
         {
@@ -4041,6 +5520,15 @@
             ]
         },
         {
+            "itemName": "Zinexts RoboPrep 32 Nucleic Acid Purification System&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/08/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Zvox SB400 Sound Bar&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -4060,15 +5548,6 @@
         },
         {
             "itemName": "1911 Christian Andreas Imhoff Medallion by Karl Goetz&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1940 Australian Sixpence&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5608,15 +7087,6 @@
         },
         {
             "itemName": "Oberammergau Wood Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Olive Wood Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
