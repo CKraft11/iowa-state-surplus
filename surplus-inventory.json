@@ -1,21 +1,20 @@
 {
-    "latestUpdate": "12/15/2026",
+    "latestUpdate": "12/17/2026",
     "items": [
+        {
+            "itemName": "10 ft PVC Pipe 10\" Diamater&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
         {
             "itemName": "2 Dr File Cabinet&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/03/2026",
-            "tags": [
-                "Office",
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "2 Dr File Cabinet w/ Wheels&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
             "tags": [
                 "Office",
                 "Furniture/Appliances"
@@ -32,31 +31,12 @@
             ]
         },
         {
-            "itemName": "3 Dr File Cabinet&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Office",
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "3 Dr Wood Cabinet&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/03/2026",
             "tags": [
                 "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "3 Hole Punch&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
             ]
         },
         {
@@ -70,7 +50,7 @@
         },
         {
             "itemName": "3M Hand-Masker M3000 Dispenser&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 3,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -107,6 +87,15 @@
             ]
         },
         {
+            "itemName": "5 Dr Lateral File&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Office"
+            ]
+        },
+        {
             "itemName": "5 Dr Lateral File Cabinet&nbsp;",
             "quantity": 2,
             "originalQuantity": 1,
@@ -123,15 +112,6 @@
             "dateAdded": "12/15/2026",
             "tags": [
                 "Projector"
-            ]
-        },
-        {
-            "itemName": "Acco 2 Hole Punch&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
             ]
         },
         {
@@ -153,15 +133,6 @@
             ]
         },
         {
-            "itemName": "Acer V1JV1 Dock&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "9/29/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Acrylic Organizer&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -171,17 +142,8 @@
             ]
         },
         {
-            "itemName": "Amazon Basics Vacuum&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "American Standard Sink&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 3,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -190,18 +152,9 @@
         },
         {
             "itemName": "Anchor Hocking Glass Measuring Cup&nbsp;",
-            "quantity": 4,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Anchor Hocking Glass Mixing Bowls 3 Pack&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -211,26 +164,6 @@
             "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "11/10/2026",
-            "tags": [
-                "Computer",
-                "Apple"
-            ]
-        },
-        {
-            "itemName": "Apple iMac 13,2 For Parts&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer",
-                "Apple"
-            ]
-        },
-        {
-            "itemName": "Apple iMac 17,1 For Parts&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Computer",
                 "Apple"
@@ -267,16 +200,6 @@
             ]
         },
         {
-            "itemName": "Apple iMac 19,2&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 1,
-            "dateAdded": "6/30/2026",
-            "tags": [
-                "Computer",
-                "Apple"
-            ]
-        },
-        {
             "itemName": "Apple iMac 21,1&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -288,7 +211,7 @@
         },
         {
             "itemName": "Apple iPad 6 32 GB with Keyboard Case&nbsp;",
-            "quantity": 4,
+            "quantity": 2,
             "originalQuantity": 4,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -297,48 +220,10 @@
             ]
         },
         {
-            "itemName": "Apple iPad Pro 11\" A1980 with Charger&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Apple"
-            ]
-        },
-        {
-            "itemName": "Apple iPad Pro 12.9\" A2229 with Charger&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Apple"
-            ]
-        },
-        {
             "itemName": "Apple iPhone 11 64 GB w/Charger&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/08/2026",
-            "tags": [
-                "AV",
-                "Apple"
-            ]
-        },
-        {
-            "itemName": "Apple iPhone 11 64GB w/Charger&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "AV",
-                "Apple"
-            ]
-        },
-        {
-            "itemName": "Apple iPhone 13 128GB w/Charger&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
             "tags": [
                 "AV",
                 "Apple"
@@ -376,7 +261,7 @@
         },
         {
             "itemName": "Apple Mac Pro 5,1 No Drive&nbsp;",
-            "quantity": 5,
+            "quantity": 1,
             "originalQuantity": 5,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -416,7 +301,7 @@
         },
         {
             "itemName": "Apple MacBook Air 9,1 No Charger&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 3,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -426,7 +311,7 @@
         },
         {
             "itemName": "Apple MacBook Pro 16,1 No Charger&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
             "tags": [
@@ -436,7 +321,7 @@
         },
         {
             "itemName": "Apple MacBook Pro 16,2 No Charger&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -446,21 +331,11 @@
         },
         {
             "itemName": "Apple Pencil (1st Gen)&nbsp;",
-            "quantity": 13,
+            "quantity": 11,
             "originalQuantity": 37,
             "dateAdded": "6/30/2026",
             "tags": [
                 "Office",
-                "Apple"
-            ]
-        },
-        {
-            "itemName": "Apple Thunderbolt Display 27\"&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Computer",
                 "Apple"
             ]
         },
@@ -483,12 +358,12 @@
             ]
         },
         {
-            "itemName": "ASB Heating Elements SHI-28487-MR Immersion Heater&nbsp;",
+            "itemName": "Arcedo Outdoor Cover&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Scientific"
+                "Other"
             ]
         },
         {
@@ -507,15 +382,6 @@
             "dateAdded": "12/15/2026",
             "tags": [
                 "Computer"
-            ]
-        },
-        {
-            "itemName": "Audio-Technica AT8531 Power Module w/ Lavalier Mic&nbsp;",
-            "quantity": 4,
-            "originalQuantity": 4,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -546,38 +412,10 @@
             ]
         },
         {
-            "itemName": "Avery 25395 Name Badges&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Axis M1025 Network Camera&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "AV",
-                "Computer"
-            ]
-        },
-        {
             "itemName": "B. Mannfeld, 'Gelnhausen' c. 1870&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Bag Fabric Gold&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -602,6 +440,33 @@
             ]
         },
         {
+            "itemName": "Base Cabinet Wood, 4 Drawers&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Bellco 7740-10010 Rocker Platform (Parts Only)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Bellco 7740-20020 Rocker Platform (Parts Only)&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Biospec 3110 Mini-Beadbeater&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -611,12 +476,12 @@
             ]
         },
         {
-            "itemName": "Blackburn Floor Pump&nbsp;",
+            "itemName": "Black &amp; Decker Vacuum Seal Rolls 2 Pack&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Scientific"
+                "Furniture/Appliances"
             ]
         },
         {
@@ -638,30 +503,39 @@
             ]
         },
         {
-            "itemName": "Box Wood&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "itemName": "Bookshelf Metal, 4 Shelves&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
         },
         {
-            "itemName": "Bradley S59-1005 Shower Valve&nbsp;",
+            "itemName": "Bookshelf Metal, 5 Shelves&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Other"
+                "Furniture/Appliances"
             ]
         },
         {
-            "itemName": "Bradley S59-2005 Shower Valve&nbsp;",
+            "itemName": "Bookshelf Metal, 6 Shelves&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Other"
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Bookshelf Wood, 6 Shelves&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
             ]
         },
         {
@@ -693,17 +567,8 @@
             ]
         },
         {
-            "itemName": "Bryce, Higbee &amp; Co. Goblet&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Bucket&nbsp;",
-            "quantity": 4,
+            "quantity": 2,
             "originalQuantity": 3,
             "dateAdded": "11/03/2026",
             "tags": [
@@ -731,39 +596,11 @@
         },
         {
             "itemName": "Bulletin Board&nbsp;",
-            "quantity": 4,
+            "quantity": 3,
             "originalQuantity": 2,
             "dateAdded": "8/06/2026",
             "tags": [
                 "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "C-Clamp&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Canon CanoScan 5600F Scanner&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office",
-                "AV"
-            ]
-        },
-        {
-            "itemName": "Canon Vixia HF R400 Camcorder&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "AV"
             ]
         },
         {
@@ -776,59 +613,12 @@
             ]
         },
         {
-            "itemName": "Canvas Wall Art&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Caribbean Beach Pebbles&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Carving Tools w/ Case&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Tools"
-            ]
-        },
-        {
             "itemName": "Casio HR-150LC Plus Calculator&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Scientific"
-            ]
-        },
-        {
-            "itemName": "Casio XR-9YW2S Tape Cartridge&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "10/20/2026",
-            "tags": [
-                "Office",
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Caulk Gun Dual Cartridge&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office",
-                "Furniture/Appliances"
             ]
         },
         {
@@ -895,17 +685,8 @@
             ]
         },
         {
-            "itemName": "Chair Metal Green&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Chair Metal, Blue&nbsp;",
-            "quantity": 1,
+            "quantity": 2,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
             "tags": [
@@ -941,7 +722,7 @@
         },
         {
             "itemName": "Chair Wood&nbsp;",
-            "quantity": 3,
+            "quantity": 1,
             "originalQuantity": 6,
             "dateAdded": "9/22/2026",
             "tags": [
@@ -967,21 +748,30 @@
             ]
         },
         {
-            "itemName": "Chair Wood, Gold Seat&nbsp;",
+            "itemName": "Chair, Blue&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
         },
         {
-            "itemName": "Charles Read, 'New Zealand Pond' 2010&nbsp;",
+            "itemName": "Chair, Green&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Other"
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Chair, Wood/Metal&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
             ]
         },
         {
@@ -1012,24 +802,6 @@
             ]
         },
         {
-            "itemName": "Chefmate HM-3000 Hand Mixer&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Children's Chair Wood&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "11/19/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Cloth Bags (Drum)&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
@@ -1048,17 +820,8 @@
             ]
         },
         {
-            "itemName": "Collapsible Basket Plastic&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Composite Folding Table&nbsp;",
-            "quantity": 11,
+            "quantity": 5,
             "originalQuantity": 14,
             "dateAdded": "12/03/2026",
             "tags": [
@@ -1075,10 +838,46 @@
             ]
         },
         {
+            "itemName": "Conduit Metal&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Conduit PVC&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Cork Board 4x4&nbsp;",
             "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "11/12/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Corning 430 pH Meter&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Couch, Blue Fabric&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Other"
             ]
@@ -1093,55 +892,10 @@
             ]
         },
         {
-            "itemName": "Custom Jameco 102121 Transformer Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Custom Jameco 102162 Transformer Box&nbsp;",
-            "quantity": 3,
+            "quantity": 1,
             "originalQuantity": 5,
             "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Custom Light Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/03/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Custom Transformer Box&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "CVTech Invance Driven Clutch&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "CVTech Trailbloc Primary Drive Clutch&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -1150,16 +904,6 @@
             "itemName": "D-Link DES-108 Switch&nbsp;",
             "quantity": 4,
             "originalQuantity": 4,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer",
-                "Networking"
-            ]
-        },
-        {
-            "itemName": "D-Link DGS-1008G Switch&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Computer",
@@ -1186,7 +930,7 @@
         },
         {
             "itemName": "Dell 22\" Monitor&nbsp;",
-            "quantity": 5,
+            "quantity": 2,
             "originalQuantity": 7,
             "dateAdded": "5/19/2026",
             "tags": [
@@ -1195,21 +939,12 @@
             ]
         },
         {
-            "itemName": "Dell 27\" Monitor&nbsp;",
+            "itemName": "Dell 24\" Monitor&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Monitor/TV",
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell DA300z Travel Hub&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
                 "Computer"
             ]
         },
@@ -1233,15 +968,6 @@
             ]
         },
         {
-            "itemName": "Dell Inspiron 1525 No Drive&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Inspiron 3537 For Parts&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1251,46 +977,10 @@
             ]
         },
         {
-            "itemName": "Dell Inspiron 7720 No Drive&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell K16A Dock&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell K17A Dock&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Latitude 3310 2-in-1 No Charger&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/13/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Latitude 3460 For Parts&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
             "tags": [
                 "Computer"
             ]
@@ -1306,7 +996,7 @@
         },
         {
             "itemName": "Dell Latitude 5410 w/Charger&nbsp;",
-            "quantity": 6,
+            "quantity": 4,
             "originalQuantity": 4,
             "dateAdded": "6/02/2026",
             "tags": [
@@ -1396,7 +1086,7 @@
         },
         {
             "itemName": "Dell Latitude 7480 w/Charger&nbsp;",
-            "quantity": 5,
+            "quantity": 4,
             "originalQuantity": 4,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -1404,17 +1094,8 @@
             ]
         },
         {
-            "itemName": "Dell Latitude 7490 For Parts&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Latitude 7490 w/Charger&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 3,
             "dateAdded": "10/06/2026",
             "tags": [
@@ -1423,15 +1104,6 @@
         },
         {
             "itemName": "Dell Latitude 9410 No Charger&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Latitude 9420 No Charger&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/15/2026",
@@ -1494,17 +1166,8 @@
             ]
         },
         {
-            "itemName": "Dell Latitude E6520 No Drive&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Latitude E6530 No Drive&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -1512,26 +1175,8 @@
             ]
         },
         {
-            "itemName": "Dell Latitude E7450 w/Charger&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Latitude E7470 For Parts&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Latitude E7470 w/Charger&nbsp;",
-            "quantity": 12,
+            "quantity": 6,
             "originalQuantity": 5,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -1540,7 +1185,7 @@
         },
         {
             "itemName": "Dell Monitor 22\"&nbsp;",
-            "quantity": 19,
+            "quantity": 10,
             "originalQuantity": 7,
             "dateAdded": "11/03/2026",
             "tags": [
@@ -1550,7 +1195,7 @@
         },
         {
             "itemName": "Dell Monitor 24\"&nbsp;",
-            "quantity": 4,
+            "quantity": 2,
             "originalQuantity": 4,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -1559,37 +1204,9 @@
             ]
         },
         {
-            "itemName": "Dell Monitor 27\" (2022)&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Monitor/TV",
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Optiplex 5040&nbsp;",
-            "quantity": 5,
+            "quantity": 2,
             "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Optiplex 7050&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 6,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Optiplex 7060&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 13,
             "dateAdded": "11/17/2026",
             "tags": [
                 "Computer"
@@ -1597,7 +1214,7 @@
         },
         {
             "itemName": "Dell OptiPlex 7060 Mini&nbsp;",
-            "quantity": 10,
+            "quantity": 6,
             "originalQuantity": 10,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -1605,37 +1222,10 @@
             ]
         },
         {
-            "itemName": "Dell Optiplex 7070&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Optiplex 7080&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Optiplex 7480 AIO&nbsp;",
-            "quantity": 9,
+            "quantity": 5,
             "originalQuantity": 2,
             "dateAdded": "11/03/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Optiplex 9030 AIO&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/01/2026",
             "tags": [
                 "Computer"
             ]
@@ -1668,24 +1258,6 @@
             ]
         },
         {
-            "itemName": "Dell Precision T7400 For Parts&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Dell Precision Tower 3420&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Dell Vostro 14 5401 For Parts&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1701,15 +1273,6 @@
             "dateAdded": "12/01/2026",
             "tags": [
                 "Other"
-            ]
-        },
-        {
-            "itemName": "Denon DN-500BD MKII Blu-Ray Player (Parts Only)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "AV"
             ]
         },
         {
@@ -1731,6 +1294,33 @@
             ]
         },
         {
+            "itemName": "Desk Metal/Composite, 60x29&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Desk Metal/Composite, 60x30&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Desk Metal/Composite, 66x24&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
             "itemName": "Desk Wood 43\" x 29\"&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -1740,13 +1330,12 @@
             ]
         },
         {
-            "itemName": "Dewalt DXH75KTHC Heater&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "itemName": "Desk, Metal/Composite&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Scientific",
-                "Tools"
+                "Furniture/Appliances"
             ]
         },
         {
@@ -1756,15 +1345,6 @@
             "dateAdded": "12/08/2026",
             "tags": [
                 "Tools"
-            ]
-        },
-        {
-            "itemName": "Diavac Limited IT-L20P Ionization Gauge&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -1778,27 +1358,9 @@
         },
         {
             "itemName": "Dish Rack&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Display One Exhibit System&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Door Sign&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
             "tags": [
                 "Other"
             ]
@@ -1878,40 +1440,12 @@
             ]
         },
         {
-            "itemName": "Ektelon Rage Graphite Racquet&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/13/2026",
+            "itemName": "Eldex Fraction Collector Rack&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Other"
-            ]
-        },
-        {
-            "itemName": "Electric Tea Lights 50 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "Elf Ears Headband&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Elmo MX-1 Board&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/13/2026",
-            "tags": [
-                "AV",
-                "Projector"
             ]
         },
         {
@@ -1933,30 +1467,12 @@
             ]
         },
         {
-            "itemName": "Epson Perfection V33&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "itemName": "Ergotron Sit/Stand Desk Topper&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Projector"
-            ]
-        },
-        {
-            "itemName": "Epson PowerLite 1985WU H619A Projector&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Projector"
-            ]
-        },
-        {
-            "itemName": "Essentials Suitcase&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
+                "Furniture/Appliances"
             ]
         },
         {
@@ -2018,60 +1534,6 @@
             ]
         },
         {
-            "itemName": "Extron XPA 2001&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "AV"
-            ]
-        },
-        {
-            "itemName": "Feature Comforts SH-CH-11-T Heater&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "Feltboard 4'x4'&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "9/03/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Filter Funnel Stand&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "FIS F1-1002 Fusion Splice Protection Sleeves&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Fisher Glass Jars w/ Lids 6 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 5,
-            "dateAdded": "10/06/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Fisher Scientific 14-648-53 Thermo-Hygro Sensor&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -2090,39 +1552,12 @@
             ]
         },
         {
-            "itemName": "Floating Shelf 2 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Fluid Pump System&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
             "tags": [
                 "Scientific"
-            ]
-        },
-        {
-            "itemName": "Folding Hand Truck Cart&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Framed Print&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances"
             ]
         },
         {
@@ -2135,19 +1570,10 @@
             ]
         },
         {
-            "itemName": "Freezer Racks&nbsp;",
-            "quantity": 31,
-            "originalQuantity": 34,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Front Shock Absorber 3703-469C&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
+            "itemName": "Misc. Freezer Racks&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Other"
             ]
@@ -2178,6 +1604,15 @@
             "tags": [
                 "Furniture/Appliances",
                 "AV"
+            ]
+        },
+        {
+            "itemName": "GE LED Tube Lights 2 Pack&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Scientific"
             ]
         },
         {
@@ -2218,7 +1653,7 @@
         },
         {
             "itemName": "Glass Baking Dish 2Qt&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -2226,21 +1661,12 @@
             ]
         },
         {
-            "itemName": "Glass Baking Dish 8” x 8”&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
+            "itemName": "Glass Top \"Anti-Shake\" Table w/ Metal Frame&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Glass Baking Dish 9” x 13”&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Other"
+                "Furniture/Appliances"
             ]
         },
         {
@@ -2248,15 +1674,6 @@
             "quantity": 4,
             "originalQuantity": 4,
             "dateAdded": "10/20/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Glass Vases 10 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/27/2026",
             "tags": [
                 "Other"
             ]
@@ -2272,7 +1689,7 @@
         },
         {
             "itemName": "Gooseneck Arm&nbsp;",
-            "quantity": 4,
+            "quantity": 3,
             "originalQuantity": 6,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -2281,28 +1698,9 @@
         },
         {
             "itemName": "Gopher PaddlePro Plus Pickleball Paddles&nbsp;",
-            "quantity": 7,
+            "quantity": 3,
             "originalQuantity": 20,
             "dateAdded": "12/08/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Goronya Remote Control Socket 4 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "AV",
-                "Tools"
-            ]
-        },
-        {
-            "itemName": "Gustav Eilers, 1879&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
             "tags": [
                 "Other"
             ]
@@ -2317,17 +1715,8 @@
             ]
         },
         {
-            "itemName": "Handheld Whiteboards&nbsp;",
-            "quantity": 9,
-            "originalQuantity": 18,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
             "itemName": "Hanging File Folders (Box)&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "9/03/2026",
             "tags": [
@@ -2339,24 +1728,6 @@
             "quantity": 4,
             "originalQuantity": 4,
             "dateAdded": "12/01/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Headset&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 1,
-            "dateAdded": "9/01/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "High Sierra Backpack&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -2386,24 +1757,6 @@
             "dateAdded": "12/01/2026",
             "tags": [
                 "Other"
-            ]
-        },
-        {
-            "itemName": "Honeywell Brown 77311-3 Motor w/ Gears&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "Honeywell HY-048BP Heater&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Scientific"
             ]
         },
         {
@@ -2443,42 +1796,6 @@
             ]
         },
         {
-            "itemName": "HP 201A Toner (Black)&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 201A Toner (Cyan)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 201A Toner (Magenta)&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 201A Toner (Yellow)&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
             "itemName": "HP 201X Toner (Cyan)&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
@@ -2498,7 +1815,7 @@
         },
         {
             "itemName": "HP 201X Toner (Yellow)&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -2526,91 +1843,10 @@
             ]
         },
         {
-            "itemName": "HP 27A Toner&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/06/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 410A Toner (Black)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 410A Toner (Cyan)&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 410A Toner (Magenta)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 410A Toner (Yellow)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 410X Toner (Cyan)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 49X Toner (Black)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 651-217 Paper Rolls 5 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
             "itemName": "HP 74A Toner&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP 96A Toner&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/06/2026",
             "tags": [
                 "Office"
             ]
@@ -2625,39 +1861,12 @@
             ]
         },
         {
-            "itemName": "HP LaserJet 1022&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/13/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
             "itemName": "HP LaserJet P1505&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
             "tags": [
                 "Office"
-            ]
-        },
-        {
-            "itemName": "HP LaserJet P1606dn&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "HP Q3964A Imaging Drum&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/06/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -2676,52 +1885,6 @@
             "dateAdded": "9/29/2026",
             "tags": [
                 "Scientific"
-            ]
-        },
-        {
-            "itemName": "IBM Model M Keyboard&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Igloo Cooler (Lab Use Only)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "9/15/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "Impact Background Support System w/ Case&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Tools"
-            ]
-        },
-        {
-            "itemName": "Inner Tell E.M.G. Meter&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "IOGear GCS1734 KVMP Switch&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "10/30/2026",
-            "tags": [
-                "Computer",
-                "Networking"
             ]
         },
         {
@@ -2762,7 +1925,7 @@
         },
         {
             "itemName": "Jars Plastic (No Lid)&nbsp;",
-            "quantity": 37,
+            "quantity": 29,
             "originalQuantity": 46,
             "dateAdded": "11/05/2026",
             "tags": [
@@ -2780,7 +1943,7 @@
         },
         {
             "itemName": "Joby Tripod w/ Case&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -2828,51 +1991,6 @@
             ]
         },
         {
-            "itemName": "Kantek Footrest&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Kettlebell 16 KG&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Kettlebell 18 KG&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Kettlebell 22 KG&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Kettlebell 24 KG&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Keyboard Case&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -2900,12 +2018,12 @@
             ]
         },
         {
-            "itemName": "King, Son &amp; Co. Floral Goblet&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
+            "itemName": "Kimble Glass Culture Tubes 72 Pack&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Other"
+                "Scientific"
             ]
         },
         {
@@ -2928,27 +2046,9 @@
         },
         {
             "itemName": "Knife Blocks Sets&nbsp;",
-            "quantity": 10,
+            "quantity": 3,
             "originalQuantity": 25,
             "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Kobalt Aluminum Hawk&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Kobalt Utility Knife 2 Pack&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -2972,12 +2072,12 @@
             ]
         },
         {
-            "itemName": "Labconco 7970800 Glass Top Assembly&nbsp;",
+            "itemName": "Large Hose Reel&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/05/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Scientific"
+                "Other"
             ]
         },
         {
@@ -2987,42 +2087,6 @@
             "dateAdded": "11/19/2026",
             "tags": [
                 "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Lasko 5160 Heater&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "LED String Lights&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "LED String Lights w/ Remote&nbsp;",
-            "quantity": 6,
-            "originalQuantity": 6,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "AV"
-            ]
-        },
-        {
-            "itemName": "Legrand 53878 Wall Plate&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -3063,28 +2127,10 @@
             ]
         },
         {
-            "itemName": "Li-Cor Line Quantum Sensor&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "9/29/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Living Accents Shower Curtain Rings 12 Pack&nbsp;",
             "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "12/08/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Loaf Pan Metal 9” x 5”&nbsp;",
-            "quantity": 4,
-            "originalQuantity": 4,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -3099,30 +2145,20 @@
             ]
         },
         {
+            "itemName": "Lockers Metal, 3 Sections&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Logitech G432 Gaming Headset&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/08/2026",
             "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Logitech H390 Headset&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
-            "itemName": "Logitech V-U0023 Webcam&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "AV",
                 "Computer"
             ]
         },
@@ -3152,15 +2188,6 @@
             "tags": [
                 "AV",
                 "Apple"
-            ]
-        },
-        {
-            "itemName": "Manfrotto Tripod&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "AV"
             ]
         },
         {
@@ -3219,7 +2246,7 @@
         },
         {
             "itemName": "Mesh Bags (Drum)&nbsp;",
-            "quantity": 6,
+            "quantity": 5,
             "originalQuantity": 6,
             "dateAdded": "12/03/2026",
             "tags": [
@@ -3236,10 +2263,10 @@
             ]
         },
         {
-            "itemName": "Metal Cart&nbsp;",
+            "itemName": "Metal Cabinet 68x36&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -3254,17 +2281,17 @@
             ]
         },
         {
-            "itemName": "Metal Folding Chairs&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 18,
-            "dateAdded": "11/12/2026",
+            "itemName": "Metal Gemini Cart, Broken Plate&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
         },
         {
             "itemName": "Metal Organizer&nbsp;",
-            "quantity": 5,
+            "quantity": 4,
             "originalQuantity": 3,
             "dateAdded": "4/07/2026",
             "tags": [
@@ -3281,15 +2308,6 @@
             ]
         },
         {
-            "itemName": "Microsoft 1661 Dock w/ Power Supply&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Computer"
-            ]
-        },
-        {
             "itemName": "Microsoft Surface Pro 7 No Charger&nbsp;",
             "quantity": 1,
             "originalQuantity": 2,
@@ -3300,7 +2318,7 @@
         },
         {
             "itemName": "Microsoft Surface Pro 7 w/Charger&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "12/01/2026",
             "tags": [
@@ -3308,28 +2326,8 @@
             ]
         },
         {
-            "itemName": "Milwaukee Martin MI413 Chlorine Photometer&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/03/2026",
-            "tags": [
-                "Scientific",
-                "AV",
-                "Tools"
-            ]
-        },
-        {
-            "itemName": "Mini Guitar&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Mini Holiday Tree Skirt&nbsp;",
-            "quantity": 6,
+            "quantity": 2,
             "originalQuantity": 6,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -3346,13 +2344,32 @@
             ]
         },
         {
+            "itemName": "Misc. DVD's&nbsp;",
+            "quantity": 28,
+            "originalQuantity": 28,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "AV",
+                "Computer"
+            ]
+        },
+        {
             "itemName": "Misc. File Folder Labels&nbsp;",
-            "quantity": 21,
+            "quantity": 6,
             "originalQuantity": 21,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Office",
                 "Scientific"
+            ]
+        },
+        {
+            "itemName": "Misc. Hand Tools&nbsp;",
+            "quantity": 5,
+            "originalQuantity": 5,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Tools"
             ]
         },
         {
@@ -3366,7 +2383,7 @@
         },
         {
             "itemName": "Misc. Pots &amp; Pans&nbsp;",
-            "quantity": 15,
+            "quantity": 12,
             "originalQuantity": 21,
             "dateAdded": "11/17/2026",
             "tags": [
@@ -3384,11 +2401,20 @@
         },
         {
             "itemName": "Misc. Wrenches&nbsp;",
-            "quantity": 24,
+            "quantity": 13,
             "originalQuantity": 24,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Tools"
+            ]
+        },
+        {
+            "itemName": "Mop Handle&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
             ]
         },
         {
@@ -3402,7 +2428,7 @@
         },
         {
             "itemName": "MSI Aegis R 10SC-017US Gaming PC&nbsp;",
-            "quantity": 10,
+            "quantity": 1,
             "originalQuantity": 10,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -3419,31 +2445,12 @@
             ]
         },
         {
-            "itemName": "MXL AC-404 USB Microphone&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "AV",
-                "Computer"
-            ]
-        },
-        {
             "itemName": "National Appliance 3634-2 Controller&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/27/2026",
             "tags": [
                 "Scientific"
-            ]
-        },
-        {
-            "itemName": "NEC E324 LCD TV&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "11/19/2026",
-            "tags": [
-                "Monitor/TV"
             ]
         },
         {
@@ -3476,15 +2483,6 @@
             ]
         },
         {
-            "itemName": "Norgren Gas Regulator&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Nustep Seated Stairstepper *for parts*&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3494,46 +2492,10 @@
             ]
         },
         {
-            "itemName": "NuTone Replacement Filters 12 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/03/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "O-Cedar Sponge Mop Refill&nbsp;",
-            "quantity": 7,
-            "originalQuantity": 17,
-            "dateAdded": "11/03/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Oasis Tree Stand&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Office Depot 3-Tab File Folders&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "OfficeDepot Sheet Protectors&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -3549,7 +2511,7 @@
         },
         {
             "itemName": "Orbit 27729 Hose Faucet Timer&nbsp;",
-            "quantity": 5,
+            "quantity": 4,
             "originalQuantity": 7,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -3558,7 +2520,7 @@
         },
         {
             "itemName": "Orbit 27770 Rotating Spike Sprinklers&nbsp;",
-            "quantity": 18,
+            "quantity": 17,
             "originalQuantity": 18,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -3566,8 +2528,17 @@
             ]
         },
         {
+            "itemName": "Ottoman, Green&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
             "itemName": "Overhead Bin Metal&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 5,
             "dateAdded": "6/02/2026",
             "tags": [
@@ -3621,30 +2592,12 @@
             ]
         },
         {
-            "itemName": "Pentel Lead Refills &amp; Eraser&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Perkin Elmer Lambda 18 UV/VIS Spectrometer&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/08/2026",
             "tags": [
                 "Scientific"
-            ]
-        },
-        {
-            "itemName": "Perma Power SR10 Surge Suppressor&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -3657,33 +2610,6 @@
             ]
         },
         {
-            "itemName": "Pfeiffer Balzers TCP 120 Turbo Pump Controller&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "Pfeiffer Balzers TCP 120A Turbo Pump Controller&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
-            "itemName": "Pfeiffer Balzers TCP 121 Turbo Pump Controller&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Philips DVD701 CD/DVD Player&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3691,6 +2617,25 @@
             "tags": [
                 "AV",
                 "Computer"
+            ]
+        },
+        {
+            "itemName": "Philips Heat Lamp&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
+            ]
+        },
+        {
+            "itemName": "Plastic Measuring Cup&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 3,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
             ]
         },
         {
@@ -3712,19 +2657,28 @@
             ]
         },
         {
-            "itemName": "Port Rolling Laptop Bag&nbsp;",
+            "itemName": "Plyo Box 12\"&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Other"
             ]
         },
         {
-            "itemName": "Portfolio&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/15/2026",
+            "itemName": "Plyo Box 18\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Other"
+            ]
+        },
+        {
+            "itemName": "Plyo Box 6\"&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Other"
             ]
@@ -3748,16 +2702,6 @@
             ]
         },
         {
-            "itemName": "Premier Paper Cutter&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office",
-                "Tools"
-            ]
-        },
-        {
             "itemName": "Produce Bags (Box)&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -3767,46 +2711,10 @@
             ]
         },
         {
-            "itemName": "Quartet Smart Board&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/30/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "RadioShack Cassette Storage Case&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "AV"
-            ]
-        },
-        {
-            "itemName": "Reindeer Ears Headband&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Remanufactured HP CE250A Toner&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "8/04/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
-            "itemName": "Remanufactured HP CF237Y Toner&nbsp;",
-            "quantity": 4,
-            "originalQuantity": 4,
-            "dateAdded": "8/25/2026",
             "tags": [
                 "Office"
             ]
@@ -3839,21 +2747,21 @@
             ]
         },
         {
-            "itemName": "Rival Toaster&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Roll Dispenser ~50”&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "Rolling Chair Allsteel, Black&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
             ]
         },
         {
@@ -3885,7 +2793,7 @@
         },
         {
             "itemName": "Rolling Chair Gray&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "8/13/2026",
             "tags": [
@@ -3921,7 +2829,7 @@
         },
         {
             "itemName": "Rolling Chair Red&nbsp;",
-            "quantity": 3,
+            "quantity": 2,
             "originalQuantity": 1,
             "dateAdded": "4/21/2026",
             "tags": [
@@ -3930,9 +2838,18 @@
         },
         {
             "itemName": "Rolling Chair, Black&nbsp;",
-            "quantity": 2,
+            "quantity": 7,
             "originalQuantity": 2,
             "dateAdded": "12/01/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Rolling Chair, Blue&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -3956,17 +2873,8 @@
             ]
         },
         {
-            "itemName": "Rolling Chair, Red&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Rolling Duffel Bag&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "10/30/2026",
             "tags": [
@@ -3978,6 +2886,33 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/01/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Rolling Task Chair, Blue&nbsp;",
+            "quantity": 2,
+            "originalQuantity": 2,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Rolling Task Chair, Purple&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
+            "itemName": "Rolling Task Chair, Red&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -4030,15 +2965,6 @@
             ]
         },
         {
-            "itemName": "ScanSnap S1300i Scanner (In Box)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Office"
-            ]
-        },
-        {
             "itemName": "Schwinn AirDyne AD6 Exercise Bike&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -4057,30 +2983,12 @@
             ]
         },
         {
-            "itemName": "Seneca Panopto Computer No Drive&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 3,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Sennheiser HD449 Headphones&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/15/2026",
             "tags": [
                 "AV"
-            ]
-        },
-        {
-            "itemName": "Serving Platter Metal&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -4112,7 +3020,7 @@
         },
         {
             "itemName": "Shelf Board Wood&nbsp;",
-            "quantity": 9,
+            "quantity": 7,
             "originalQuantity": 9,
             "dateAdded": "12/08/2026",
             "tags": [
@@ -4192,21 +3100,21 @@
             ]
         },
         {
-            "itemName": "Shock Absorber&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Shure QLXD4 H50 Wireless Receiver&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/17/2026",
             "tags": [
                 "AV"
+            ]
+        },
+        {
+            "itemName": "Side Table, Wood&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
             ]
         },
         {
@@ -4220,6 +3128,15 @@
             ]
         },
         {
+            "itemName": "Sirchie 618RE Evidence Vacuum Sweeper Kit&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances"
+            ]
+        },
+        {
             "itemName": "Skyline Mirage Marquee Lite Beam For Display&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -4230,7 +3147,7 @@
         },
         {
             "itemName": "Sloan ETF233 Transformer&nbsp;",
-            "quantity": 4,
+            "quantity": 2,
             "originalQuantity": 4,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -4239,7 +3156,7 @@
         },
         {
             "itemName": "SMC 8848M&nbsp;",
-            "quantity": 5,
+            "quantity": 4,
             "originalQuantity": 5,
             "dateAdded": "11/03/2026",
             "tags": [
@@ -4274,6 +3191,15 @@
             ]
         },
         {
+            "itemName": "Soil Moisture Equipment 2725A Jet Fill Tensiometer&nbsp;",
+            "quantity": 5,
+            "originalQuantity": 5,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Scientific"
+            ]
+        },
+        {
             "itemName": "Sony Bravia KDL-46S5100 TV&nbsp;",
             "quantity": 2,
             "originalQuantity": 2,
@@ -4281,15 +3207,6 @@
             "tags": [
                 "AV",
                 "Monitor/TV"
-            ]
-        },
-        {
-            "itemName": "Sony ICD-P320 Recorder&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "AV"
             ]
         },
         {
@@ -4302,58 +3219,12 @@
             ]
         },
         {
-            "itemName": "Sony VGN-S380P For Parts&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "AV"
-            ]
-        },
-        {
             "itemName": "Stainless Wash Tub, with Stand &amp; Casters&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
-            ]
-        },
-        {
-            "itemName": "Stancor GSD-250 Step-Down Auto-Transformer&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Steam Iron&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Steelcase Casters 15 Pack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/23/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Stepstool Wood&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances",
-                "Tools"
             ]
         },
         {
@@ -4375,19 +3246,19 @@
             ]
         },
         {
-            "itemName": "Styrofoam Cooler&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 3,
-            "dateAdded": "11/03/2026",
+            "itemName": "Sullivans Ribbon Roll&nbsp;",
+            "quantity": 3,
+            "originalQuantity": 5,
+            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
         },
         {
-            "itemName": "Sullivans Ribbon Roll&nbsp;",
-            "quantity": 5,
-            "originalQuantity": 5,
-            "dateAdded": "12/15/2026",
+            "itemName": "Sunglasses&nbsp;",
+            "quantity": 4,
+            "originalQuantity": 4,
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Other"
             ]
@@ -4411,24 +3282,6 @@
             ]
         },
         {
-            "itemName": "Table Metal/ Composite Top w/ Wheels 60\" x 30\"&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Table Metal/Composite Top w/ Wheels 30\" x 24\"&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
             "itemName": "Table Metal/Composite Top w/ Wheels 36\" x 36\"&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -4438,12 +3291,12 @@
             ]
         },
         {
-            "itemName": "Tablet Flex Stand&nbsp;",
+            "itemName": "Talboys 1000 STD Orbital Shaker (Parts Only)&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
-                "Furniture/Appliances"
+                "Scientific"
             ]
         },
         {
@@ -4465,15 +3318,6 @@
             ]
         },
         {
-            "itemName": "Temperature Controller&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/03/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Themistokles von Eckenbrecher, 'On the Bosphorus'&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -4483,22 +3327,12 @@
             ]
         },
         {
-            "itemName": "Thermocouple Wire Probe 4 Pack&nbsp;",
+            "itemName": "Thermolyne Sybron Nuova II Hot Plate Stirrer&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/03/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Scientific"
-            ]
-        },
-        {
-            "itemName": "Timex Alarm Clock Radio&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances",
-                "AV"
             ]
         },
         {
@@ -4539,15 +3373,6 @@
             ]
         },
         {
-            "itemName": "Tray Metal&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/03/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Trendnet TE100-S8 Switch&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -4562,15 +3387,6 @@
             "quantity": 2,
             "originalQuantity": 2,
             "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Tripp-Lite Diagnostic Surge Suppressor&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/08/2026",
             "tags": [
                 "Other"
             ]
@@ -4604,30 +3420,22 @@
             ]
         },
         {
-            "itemName": "Uline S-11877 Fiber Drum&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 5,
-            "dateAdded": "11/17/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Union Pacific 150 Years Coin&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Utensil Trays&nbsp;",
-            "quantity": 16,
+            "quantity": 14,
             "originalQuantity": 16,
             "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
+            ]
+        },
+        {
+            "itemName": "UVP CC-60 Chromato-Vue Cabinet&nbsp;",
+            "quantity": 1,
+            "originalQuantity": 1,
+            "dateAdded": "12/17/2026",
+            "tags": [
+                "Furniture/Appliances",
+                "Scientific"
             ]
         },
         {
@@ -4641,7 +3449,7 @@
         },
         {
             "itemName": "Vaddio RoboSHOT 12 HD PTZ 998-9900-000 Camera&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 2,
             "dateAdded": "12/15/2026",
             "tags": [
@@ -4665,15 +3473,6 @@
             "dateAdded": "12/15/2026",
             "tags": [
                 "AV"
-            ]
-        },
-        {
-            "itemName": "Veltex Ribbon Roll&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -4749,24 +3548,6 @@
             ]
         },
         {
-            "itemName": "VSC Soundpacer C-5 Recorder/Player&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/08/2026",
-            "tags": [
-                "AV"
-            ]
-        },
-        {
-            "itemName": "Water Jug (Lab Use Only)&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "10/13/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Wicker Basket&nbsp;",
             "quantity": 3,
             "originalQuantity": 5,
@@ -4786,20 +3567,11 @@
         },
         {
             "itemName": "Wire Tree Tags 1000 Pack&nbsp;",
-            "quantity": 12,
+            "quantity": 9,
             "originalQuantity": 15,
             "dateAdded": "12/01/2026",
             "tags": [
                 "Other"
-            ]
-        },
-        {
-            "itemName": "Wood Chair, Blue&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Furniture/Appliances"
             ]
         },
         {
@@ -4821,19 +3593,19 @@
             ]
         },
         {
-            "itemName": "Wood Partition&nbsp;",
+            "itemName": "Wood Hutch/Frame&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
+            "dateAdded": "12/17/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
         },
         {
-            "itemName": "Wood Side Table&nbsp;",
+            "itemName": "Wood Partition&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/12/2026",
+            "dateAdded": "12/15/2026",
             "tags": [
                 "Furniture/Appliances"
             ]
@@ -4854,33 +3626,6 @@
             "dateAdded": "12/01/2026",
             "tags": [
                 "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Woven Basket&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Wreath&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/01/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "WWI British Army Cap Badge, 15th Battallion&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -4917,15 +3662,6 @@
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "12/08/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Zoom H4n Pro Handy Recorder&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "12/15/2026",
             "tags": [
                 "Other"
             ]
@@ -5021,15 +3757,6 @@
             ]
         },
         {
-            "itemName": "1977 Avon Glass Egg Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "1977 Noritake Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5040,42 +3767,6 @@
         },
         {
             "itemName": "1977 Porcelain Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1978 Franklin Mint Egg Pendant&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1978 Goebel Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1978 Noritake Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1979 Noritake Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5102,25 +3793,7 @@
             ]
         },
         {
-            "itemName": "1982 Noritake Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "1983 Noritake Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1984 Finnish Clay Chicken&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5148,15 +3821,6 @@
         },
         {
             "itemName": "1987 Noritake Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "1988 Christmas Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5282,24 +3946,6 @@
             ]
         },
         {
-            "itemName": "AARFAC Gold Rooster Pin&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Adolph Menzel 'Evening Party' 1874&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Aidees of Torquay Pomander Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5309,30 +3955,12 @@
             ]
         },
         {
-            "itemName": "Alabaster Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Scientific"
-            ]
-        },
-        {
             "itemName": "Alcamo Clay Pig Plaque&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
             "tags": [
                 "AV"
-            ]
-        },
-        {
-            "itemName": "American Chestnut 'Country Pride' Figurine&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
             ]
         },
         {
@@ -5346,7 +3974,7 @@
         },
         {
             "itemName": "Angel Egg&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 3,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -5354,25 +3982,7 @@
             ]
         },
         {
-            "itemName": "Avon Egg Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Avon Porcelain Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Avon Robin Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5399,15 +4009,6 @@
             ]
         },
         {
-            "itemName": "Baccarat Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Balinese Doll&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5417,34 +4018,7 @@
             ]
         },
         {
-            "itemName": "Beaded Rooster Pin&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Beeswax Chicken Figurine&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Bing and Grohndahl Egg Trinket Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Black Iron Chickens&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5507,24 +4081,6 @@
             ]
         },
         {
-            "itemName": "CFW Enamel Rooster Pin&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Chicken Candle Holder&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Clay Chicken&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5552,15 +4108,6 @@
             ]
         },
         {
-            "itemName": "Clay Rooster Pin&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Cloisonne Rooster Sculpture&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5579,24 +4126,6 @@
             ]
         },
         {
-            "itemName": "Crochet Doll&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 5,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Crystal Etched Egg&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 4,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Czarina's Bouquet Imperial Jeweled Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5606,25 +4135,7 @@
             ]
         },
         {
-            "itemName": "Danish Ceramic Chickens&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Decorated Emu Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Dept. 56 'American Rooster' Figurine&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5687,25 +4198,7 @@
             ]
         },
         {
-            "itemName": "Etched Stone Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Faberge Crystal Rose Bouquet Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Faberge Crystal Violet Bouquet Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5723,15 +4216,6 @@
             ]
         },
         {
-            "itemName": "Fabric Hen&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Fenton Custard Glass Handpainted Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5741,52 +4225,7 @@
             ]
         },
         {
-            "itemName": "Fenton Custard Glass Holly Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Fenton Glass Nativity Egg on Pedestal&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Floral Porcelain Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Fostoria Glass Co. Toothpick Holder&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 3,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Framed Chicken Painting on Medallion&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Franklin Mint 'The Crucifixion' Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5805,15 +4244,6 @@
         },
         {
             "itemName": "Fukagawa Egg Trinket Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Gatti/G. Dura 'Esequie di una Zitella' 1851&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5858,33 +4288,6 @@
             ]
         },
         {
-            "itemName": "German Candle Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Glass Rooster&nbsp;",
-            "quantity": 3,
-            "originalQuantity": 7,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Goebel Frosted Glass Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Golden Crown Imperial Jeweled Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -5895,15 +4298,6 @@
         },
         {
             "itemName": "Gorham Egg Trinket Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Green Marble Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -5939,24 +4333,6 @@
             ]
         },
         {
-            "itemName": "Hand Painted Goose Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Hen and Chicks Figurine&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Indian Cloth Doll&nbsp;",
             "quantity": 8,
             "originalQuantity": 8,
@@ -5975,52 +4351,7 @@
             ]
         },
         {
-            "itemName": "Italian Metal Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Japanese Geisha Girl Doll&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Japanese Porcelain Chicken Figurines&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Japanese School Girl Doll&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "L. E. Smith Glass Co. Toothpick Holder&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Large Rooster Figurine&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -6056,15 +4387,6 @@
             ]
         },
         {
-            "itemName": "Lefton Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Lenox Crystal 'Enchanted Swans'&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -6077,15 +4399,6 @@
             "itemName": "Limoges Egg Trinket Box&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Marble Egg&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 2,
             "dateAdded": "11/10/2026",
             "tags": [
                 "Other"
@@ -6111,17 +4424,8 @@
         },
         {
             "itemName": "Metal Rooster&nbsp;",
-            "quantity": 2,
-            "originalQuantity": 3,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Metal Rooster Pin&nbsp;",
             "quantity": 1,
-            "originalQuantity": 1,
+            "originalQuantity": 3,
             "dateAdded": "11/10/2026",
             "tags": [
                 "Other"
@@ -6155,15 +4459,6 @@
             ]
         },
         {
-            "itemName": "Miniature Porcelain Vase&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Navajo Clay Chicken&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -6173,34 +4468,7 @@
             ]
         },
         {
-            "itemName": "Oberammergau Wood Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Painted Bronze Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Painted Chicken Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Painted Clay Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -6245,15 +4513,6 @@
             ]
         },
         {
-            "itemName": "Painted Goose Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Painted Porcelain Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 2,
@@ -6273,7 +4532,7 @@
         },
         {
             "itemName": "Painted Wood Egg&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 4,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -6308,15 +4567,6 @@
             ]
         },
         {
-            "itemName": "Polish Rooster Figurine&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Porcelain Birthing Egg&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
@@ -6336,7 +4586,7 @@
         },
         {
             "itemName": "Porcelain Egg&nbsp;",
-            "quantity": 2,
+            "quantity": 1,
             "originalQuantity": 4,
             "dateAdded": "11/10/2026",
             "tags": [
@@ -6344,88 +4594,7 @@
             ]
         },
         {
-            "itemName": "Porcelain Egg with Blue Bird&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Porcelain Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Portugese Rooster Figurine&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Princess' Legacy Imperial Jeweled Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Rene Burri Mundgeblasen Glass Chicken&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Richards &amp; Hartley Glass Co. Compote&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Rooster and Hen Figurine&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Royal Copenhagen Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Royal Copenhagen Rooster 1024&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Royal Copenhagen Rooster 1025&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -6498,15 +4667,6 @@
         },
         {
             "itemName": "Schlaraffen Linzia Medal on Ribbon&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Schlaraffia Bilitia Enameled Medal&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -6695,115 +4855,7 @@
             ]
         },
         {
-            "itemName": "Sterling Silver Filigree Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Sterling Silver Hatching Egg Pendant&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Sterling Silver Italian Rooster Pin&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Stone Carved Chicken on Pedestal&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Stone Chicken&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Stone Hen&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Stone Mosaic Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Stone Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Swarovski Crystal Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Swedish Chicken Figurines&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Tibetan Brass Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Tin Chicken Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Toffano Place Card Holders&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -6821,15 +4873,6 @@
             ]
         },
         {
-            "itemName": "U.S. Glass Co. Goblet&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "U.S. Glass Co. Tumbler&nbsp;",
             "quantity": 3,
             "originalQuantity": 3,
@@ -6839,43 +4882,7 @@
             ]
         },
         {
-            "itemName": "Unsigned Maritime View&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Veneto Flair Egg&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Venezuela Glass Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
             "itemName": "Villaroy and Boch Egg Trinket Box&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Other"
-            ]
-        },
-        {
-            "itemName": "Wallace Silverplated Egg Trinket Box&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
             "dateAdded": "11/10/2026",
@@ -6932,24 +4939,6 @@
             "itemName": "Wood Egg Necklace&nbsp;",
             "quantity": 1,
             "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Wood Limberjack&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 1,
-            "dateAdded": "11/10/2026",
-            "tags": [
-                "Furniture/Appliances"
-            ]
-        },
-        {
-            "itemName": "Wood Rooster&nbsp;",
-            "quantity": 1,
-            "originalQuantity": 2,
             "dateAdded": "11/10/2026",
             "tags": [
                 "Furniture/Appliances"
